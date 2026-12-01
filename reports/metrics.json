@@ -1,0 +1,132 @@
+{
+  "revenue_total": 37451015.0,
+  "mau_growth": 8.219500706547338,
+  "conv_jan": 9.19,
+  "conv_dec": 8.37,
+  "ret_m1": 68.8881818181818,
+  "ret_m3": 49.468888888888884,
+  "ret_m6": 30.953333333333333,
+  "ret_by_channel": {
+    "referral": 60.8,
+    "organic": 58.3,
+    "email": 57.3,
+    "paid_search": 52.6,
+    "social": 45.8
+  },
+  "cr_desktop": 7.4,
+  "cr_mobile": 3.98,
+  "checkout_to_purchase_mobile": 46.4,
+  "checkout_to_purchase_desktop": 61.5,
+  "cart_to_checkout_mobile": 48.3,
+  "cart_to_checkout_desktop": 62.5,
+  "spend_total": 12855704.0,
+  "spend_loss_channels": 11107303.0,
+  "ue": {
+    "email": {
+      "cac": 150.0,
+      "arpu": 1049.0,
+      "ltv_margin": 262.0,
+      "romi_pct": 74.0,
+      "user_to_buyer_pct": 25.0
+    },
+    "referral": {
+      "cac": 304.0,
+      "arpu": 1409.0,
+      "ltv_margin": 352.0,
+      "romi_pct": 16.0,
+      "user_to_buyer_pct": 29.9
+    },
+    "paid_search": {
+      "cac": 631.0,
+      "arpu": 1016.0,
+      "ltv_margin": 254.0,
+      "romi_pct": -60.0,
+      "user_to_buyer_pct": 23.2
+    },
+    "social": {
+      "cac": 398.0,
+      "arpu": 510.0,
+      "ltv_margin": 128.0,
+      "romi_pct": -68.0,
+      "user_to_buyer_pct": 13.4
+    },
+    "organic": {
+      "cac": 0.0,
+      "arpu": 1015.0,
+      "ltv_margin": 254.0,
+      "romi_pct": null,
+      "user_to_buyer_pct": 23.5
+    }
+  },
+  "rfm_top_customers_pct": 16.9,
+  "rfm_top_revenue_pct": 32.2,
+  "rfm_lost_valuable": 896,
+  "rfm_lost_valuable_revenue": 7059575.0,
+  "rfm_at_risk": 2099,
+  "ab": {
+    "n_control": 9206,
+    "n_treatment": 9086,
+    "srm_p": 0.3749392141198511,
+    "conv": {
+      "control": 0.10178144688246796,
+      "treatment": 0.10741800572309047,
+      "diff": 0.005636558840622516,
+      "ci": [
+        -0.0032340654272303322,
+        0.014507183108475364
+      ],
+      "uplift": 0.055379040220673297,
+      "p_value": 0.21292527594786592
+    },
+    "c2p": {
+      "control": 0.5314498933901919,
+      "treatment": 0.5898305084745762,
+      "diff": 0.0583806150843843,
+      "ci": [
+        0.02610227475693845,
+        0.09065895541183015
+      ],
+      "uplift": 0.10985158866429785,
+      "p_value": 0.0003926458923967344
+    },
+    "c2p_mobile": {
+      "control": 0.4797891036906854,
+      "treatment": 0.5121951219512194,
+      "diff": 0.03240601826053402,
+      "ci": [
+        -0.009248239611280372,
+        0.07406027613234842
+      ],
+      "uplift": 0.06754221388367714,
+      "p_value": 0.1273007039618838
+    },
+    "c2p_desktop": {
+      "control": 0.611111111111111,
+      "treatment": 0.7073863636363635,
+      "diff": 0.09627525252525249,
+      "ci": [
+        0.04732574887635193,
+        0.14522475617415304
+      ],
+      "uplift": 0.15754132231404955,
+      "p_value": 0.00011573776290144156
+    },
+    "guard": {
+      "ARPU, выручка на пользователя": {
+        "control": 377.055,
+        "treatment": 389.812,
+        "ci_low": -33.325,
+        "ci_high": 56.768,
+        "p_value": 0.57
+      },
+      "AOV, средний чек": {
+        "control": 3481.614,
+        "treatment": 3392.557,
+        "ci_low": -342.745,
+        "ci_high": 164.633,
+        "p_value": 0.491
+      }
+    },
+    "n_needed": 46273
+  }
+}
