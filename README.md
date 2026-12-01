@@ -147,7 +147,7 @@ LTV = выручка за наблюдаемый период × маржа 25%.
 ## Как запустить
 
 ```bash
-git clone https://github.com/<your-username>/marketplace-analytics.git
+git clone https://github.com/SuperKras/marketplace-analytics.git
 cd marketplace-analytics
 pip install -r requirements.txt
 
